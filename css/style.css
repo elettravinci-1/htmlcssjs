@@ -1,0 +1,13 @@
+/*RESET RULE*/
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Here begins te body*/
+p{
+    text-transform: capitalize;
+    color: black;
+    font-size: larger;
+}
